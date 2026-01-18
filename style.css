@@ -1,0 +1,49 @@
+.buttons {
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+
+#rock{
+   border: 4px solid white;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    color: white;
+    background-color: black;
+}
+
+#paper{
+    border: 4px solid white;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    color: white;
+    background-color: black;
+}
+
+
+#scissor{
+    border: 4px solid white;
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    color: white;
+    background-color: black;
+}
+
+
+#container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    color: white;
+
+}
+
+body{
+    background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgROr-YWQJau5HBBA9jGnqWu_sCbaSV4kmmpjAmAePn57X6TONXMmJmrKVZOFUfmtynQKPgq84TSh9lY_2BRDMZZA_vP3pLKgcx2tx0ert3pmwwvivEi6cWjqRFK50dBNb_A6jiBNhMuyiQGlXgqMXpyLtoz79Uk_p7bsH9zVsbZz-wtCKyFPSh/s1920/RPS_103A_Still%203.jpg);
+}
